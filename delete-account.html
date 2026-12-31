@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Delete your account or data | FaraBank</title>
+	<meta name="description" content="Ask FaraBank to delete your account or some of your data.">
+	<meta name="theme-color" content="#d51889">
+	<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+	<link rel="stylesheet" href="style.css?v=4c075a34">
+	<link rel="alternate" hreflang="en" href="https://www.farabank.app/delete-account.html">
+	<link rel="alternate" hreflang="fa" href="https://www.farabank.app/fa/delete-account.html">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="FaraBank">
+	<meta property="og:title" content="Delete your account or data | FaraBank">
+	<meta property="og:description" content="Ask FaraBank to delete your account or some of your data.">
+	<meta property="og:url" content="https://www.farabank.app/delete-account.html">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:locale:alternate" content="fa_IR">
+	<meta property="og:image" content="https://www.farabank.app/social-en.png">
+	<meta property="og:image:type" content="image/png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="FaraBank logo with the words: Your personal accountant">
+	<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+	<div class="wrap">
+		<a class="brand" href="index.html"><img src="logo.svg" alt="" width="40" height="40">FaraBank</a>
+		<nav aria-label="Main">
+			<a href="privacy.html">Privacy policy</a>
+			<a href="terms.html">App terms</a>
+			<a href="delete-account.html" aria-current="page">Delete your data</a>
+			<a href="fa/delete-account.html" lang="fa" dir="rtl" hreflang="fa">فارسی</a>
+		</nav>
+	</div>
+</header>
+<main>
+<article class="wrap text delete-account">
+	<h1>Delete your account or data</h1>
+	<p>Use this form to ask Farayan Group to delete your FaraBank account or some of your data. It prepares an email for you to send from the address you use with FaraBank, so we can confirm the request is yours.</p>
+
+	<form id="request">
+		<label for="email">Your FaraBank email address</label>
+		<input id="email" type="email" autocomplete="email" required>
+		<fieldset>
+			<legend>What should we delete?</legend>
+			<label><input type="radio" name="scope" value="My account and all my data" checked> My account and all my data</label>
+			<label><input type="radio" name="scope" value="Only some of my data"> Only some of my data, and keep my account</label>
+		</fieldset>
+		<label for="details" id="details-label">Details (optional)</label>
+		<textarea id="details" rows="4" maxlength="1000"></textarea>
+		<button class="button" type="submit">Prepare email</button>
+		<p id="status" role="status" hidden>Your email app should now be open. Your request is made only once you send the email. If nothing opened, write to support@farabank.app yourself.</p>
+		<noscript><p>This form needs JavaScript. You can email support@farabank.app instead.</p></noscript>
+	</form>
+	<p>You can also write directly to <a href="mailto:support@farabank.app?subject=FaraBank%20deletion%20request">support@farabank.app</a>. Never send us passwords, PINs or full card numbers.</p>
+
+	<h2>What happens next</h2>
+	<ol>
+		<li>We may reply to confirm that the account is yours.</li>
+		<li>We delete the data within 30 days of confirming your request.</li>
+		<li>We email you when it is done.</li>
+	</ol>
+
+	<h2>What is deleted</h2>
+	<p>For a full deletion: your profile and sign-in details, bank accounts, transactions, purchases, debts, people you added, notes and pictures. This cannot be undone.</p>
+	<p>Copies in backups and server logs are removed within 90 days. We keep information longer only if the law requires it.</p>
+
+	<h2>Data on your device</h2>
+	<p>We cannot erase records stored on your phone or computer. To remove them, clear the app's data or uninstall it. For the web app, clear the site's data in your browser.</p>
+</article>
+<script>
+	const form = document.getElementById('request')
+	const details = document.getElementById('details')
+	const scope = () => form.elements.scope.value
+	const updateDetails = () => {
+		details.required = scope().startsWith('Only')
+		document.getElementById('details-label').textContent =
+			details.required ? 'Which data should we delete?' : 'Details (optional)'
+	}
+	form.addEventListener('change', updateDetails)
+	updateDetails()
+	form.addEventListener('submit', (event) => {
+		event.preventDefault()
+		const body = [
+			'Please process my FaraBank deletion request.', '',
+			'Account email: ' + form.elements.email.value,
+			'Delete: ' + scope(),
+			'Details: ' + (details.value.trim() || 'None'),
+		].join('\r\n')
+		document.getElementById('status').hidden = false
+		location.href = 'mailto:support@farabank.app?subject=' +
+			encodeURIComponent('FaraBank deletion request') + '&body=' + encodeURIComponent(body)
+	})
+</script>
+</main>
+<footer>
+	<div class="wrap">
+		<span>FaraBank, by Farayan Group</span>
+		<a href="mailto:support@farabank.app">support@farabank.app</a>
+	</div>
+</footer>
+</body>
+</html>

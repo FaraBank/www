@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>حذف حساب کاربری یا اطلاعات | فرابانک</title>
+	<meta name="description" content="درخواست حذف حساب کاربری فرابانک یا بخشی از اطلاعات.">
+	<meta name="theme-color" content="#d51889">
+	<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+	<link rel="stylesheet" href="../style.css?v=4c075a34">
+	<link rel="alternate" hreflang="en" href="https://www.farabank.app/delete-account.html">
+	<link rel="alternate" hreflang="fa" href="https://www.farabank.app/fa/delete-account.html">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="فرابانک">
+	<meta property="og:title" content="حذف حساب کاربری یا اطلاعات | فرابانک">
+	<meta property="og:description" content="درخواست حذف حساب کاربری فرابانک یا بخشی از اطلاعات.">
+	<meta property="og:url" content="https://www.farabank.app/fa/delete-account.html">
+	<meta property="og:locale" content="fa_IR">
+	<meta property="og:locale:alternate" content="en_US">
+	<meta property="og:image" content="https://www.farabank.app/social-fa.png">
+	<meta property="og:image:type" content="image/png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="لوگوی فرابانک و عبارت «حساب‌دار شخصی شما»">
+	<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+	<div class="wrap">
+		<a class="brand" href="index.html"><img src="../logo.svg" alt="" width="40" height="40">فرابانک</a>
+		<nav aria-label="منوی اصلی">
+			<a href="privacy.html">حریم خصوصی</a>
+			<a href="terms.html">شرایط استفاده</a>
+			<a href="delete-account.html" aria-current="page">حذف اطلاعات</a>
+			<a href="../delete-account.html" lang="en" dir="ltr" hreflang="en">English</a>
+		</nav>
+	</div>
+</header>
+<main>
+<article class="wrap text delete-account">
+	<h1>حذف حساب کاربری یا اطلاعات</h1>
+	<p>با این فرم می‌توانید از گروه فرایان بخواهید حساب فرابانک شما یا بخشی از اطلاعاتتان را حذف کند. فرم یک ایمیل آماده می‌کند تا آن را از همان نشانی‌ای که در فرابانک استفاده می‌کنید بفرستید و ما مطمئن شویم درخواست از طرف شماست.</p>
+
+	<form id="request">
+		<label for="email">ایمیل شما در فرابانک</label>
+		<input id="email" type="email" dir="ltr" autocomplete="email" required>
+		<fieldset>
+			<legend>چه چیزی را حذف کنیم؟</legend>
+			<label><input type="radio" name="scope" value="حساب کاربری و همه اطلاعات من" checked> حساب کاربری و همه اطلاعات من</label>
+			<label><input type="radio" name="scope" value="فقط بخشی از اطلاعات من" id="partial"> فقط بخشی از اطلاعات من؛ حساب کاربری‌ام بماند</label>
+		</fieldset>
+		<label for="details" id="details-label">توضیحات (اختیاری)</label>
+		<textarea id="details" rows="4" maxlength="1000"></textarea>
+		<button class="button" type="submit">آماده کردن ایمیل</button>
+		<p id="status" role="status" hidden>برنامه ایمیل شما باید باز شده باشد. درخواست شما فقط پس از فرستادن ایمیل ثبت می‌شود. اگر چیزی باز نشد، خودتان به <bdi>support@farabank.app</bdi> ایمیل بزنید.</p>
+		<noscript><p>این فرم به جاوااسکریپت نیاز دارد. می‌توانید به‌جای آن به <bdi>support@farabank.app</bdi> ایمیل بزنید.</p></noscript>
+	</form>
+	<p>می‌توانید مستقیم هم به <a href="mailto:support@farabank.app" dir="ltr">support@farabank.app</a> ایمیل بزنید. هرگز رمز عبور، رمز کارت یا شماره کامل کارت را برای ما نفرستید.</p>
+
+	<h2>بعد از درخواست چه می‌شود؟</h2>
+	<ol>
+		<li>ممکن است برای اطمینان از اینکه حساب متعلق به شماست، به ایمیلتان پاسخ دهیم.</li>
+		<li>حداکثر ۳۰ روز پس از تأیید درخواست، اطلاعات را حذف می‌کنیم.</li>
+		<li>پس از پایان کار به شما ایمیل می‌زنیم.</li>
+	</ol>
+
+	<h2>چه چیزهایی حذف می‌شود؟</h2>
+	<p>در حذف کامل: مشخصات کاربری و اطلاعات ورود، حساب‌های بانکی، تراکنش‌ها، خریدها، بدهی‌ها، افرادی که اضافه کرده‌اید، یادداشت‌ها و تصویرها. این کار برگشت‌پذیر نیست.</p>
+	<p>نسخه‌های موجود در پشتیبان‌ها و گزارش‌های سرور حداکثر تا ۹۰ روز پاک می‌شوند. فقط در صورت الزام قانون، اطلاعات را بیشتر نگه می‌داریم.</p>
+
+	<h2>اطلاعات روی دستگاه شما</h2>
+	<p>ما نمی‌توانیم اطلاعات ذخیره‌شده روی گوشی یا کامپیوتر شما را پاک کنیم. برای این کار، داده‌های برنامه را پاک یا برنامه را حذف کنید. در برنامه وب، داده‌های سایت را از مرورگر پاک کنید.</p>
+</article>
+<script>
+	const form = document.getElementById('request')
+	const details = document.getElementById('details')
+	const updateDetails = () => {
+		details.required = document.getElementById('partial').checked
+		document.getElementById('details-label').textContent =
+			details.required ? 'کدام اطلاعات را حذف کنیم؟' : 'توضیحات (اختیاری)'
+	}
+	form.addEventListener('change', updateDetails)
+	updateDetails()
+	form.addEventListener('submit', (event) => {
+		event.preventDefault()
+		const body = [
+			'لطفاً درخواست حذف من در فرابانک را انجام دهید.', '',
+			'ایمیل حساب: ' + form.elements.email.value,
+			'مورد حذف: ' + form.elements.scope.value,
+			'توضیحات: ' + (details.value.trim() || 'ندارد'),
+		].join('\r\n')
+		document.getElementById('status').hidden = false
+		location.href = 'mailto:support@farabank.app?subject=' +
+			encodeURIComponent('درخواست حذف فرابانک') + '&body=' + encodeURIComponent(body)
+	})
+</script>
+</main>
+<footer>
+	<div class="wrap">
+		<span>فرابانک، محصول گروه فرایان</span>
+		<a href="mailto:support@farabank.app" dir="ltr">support@farabank.app</a>
+	</div>
+</footer>
+</body>
+</html>
